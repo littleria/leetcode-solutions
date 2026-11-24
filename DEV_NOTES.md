@@ -100,3 +100,7 @@ Personal development log — notes, findings, and ongoing work.
 
 ## 2026-11-18
 - Added basic usage examples to README
+
+## 2026-11-25
+- Consolidated duplicate helper functions
+- Added type hints to helper functions
