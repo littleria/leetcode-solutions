@@ -113,3 +113,8 @@ Personal development log — notes, findings, and ongoing work.
 ## 2026-12-16
 - Reorganised test fixtures
 - Improved log message formatting
+
+## 2026-12-16
+- Removed unused variable declarations
+- Reviewed security headers configuration
+- Added .editorconfig for consistent formatting
