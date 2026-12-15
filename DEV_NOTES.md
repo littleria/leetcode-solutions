@@ -104,3 +104,8 @@ Personal development log — notes, findings, and ongoing work.
 ## 2026-11-25
 - Consolidated duplicate helper functions
 - Added type hints to helper functions
+
+## 2026-12-16
+- Updated CI cache strategy
+- Improved log message formatting
+- Fixed off-by-one error in loop
