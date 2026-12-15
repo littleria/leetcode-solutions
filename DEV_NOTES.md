@@ -109,3 +109,7 @@ Personal development log — notes, findings, and ongoing work.
 - Updated CI cache strategy
 - Improved log message formatting
 - Fixed off-by-one error in loop
+
+## 2026-12-16
+- Reorganised test fixtures
+- Improved log message formatting
